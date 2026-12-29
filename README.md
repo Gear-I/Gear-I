@@ -14,3 +14,9 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
+
+## Fork synchronization dashboard
+
+![Fork synchronization dashboard](assets/fork-sync.svg)
+
+Aggregate statistics from the latest automated fork check. No repository names are published.
